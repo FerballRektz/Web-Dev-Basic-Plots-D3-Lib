@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/Pie_chart.css">
+    <title>Document</title>
+</head>
+<body>
+    <div id ="radio-buttons">
+        <label>
+            <input type="radio" name="dataset" value="apples" checked onchange="window.change(this.value)"> 
+            Apples
+        </label>
+        <label>
+            <input type="radio" name="dataset" value="oranges" onchange="window.change(this.value)"> 
+            Oranges
+        </label>
+    </div>
+    <div id="container"></div>
+    <script type = "module" src="scripts/Pie_chart.js"></script>
+</body>
+</html>
